@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_efeito_pisca",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_efeito_pisca",
+  "parent":{
+    "name":"script",
+    "path":"folders/defeitos_especiais/efeito_pisca/script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

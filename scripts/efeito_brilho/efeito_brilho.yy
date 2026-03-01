@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"efeito_brilho",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"efeito_brilho",
+  "parent":{
+    "name":"efeito_brilho",
+    "path":"folders/defeitos_especiais/efeito_brilho.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

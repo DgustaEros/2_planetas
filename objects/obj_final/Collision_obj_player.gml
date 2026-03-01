@@ -1,0 +1,4 @@
+if (!transicao)
+{
+    transicao = true;
+}

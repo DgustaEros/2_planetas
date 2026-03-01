@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":110.18449,
+  "exportDir":"",
+  "name":"snd",
+  "parent":{
+    "name":"2 planetas",
+    "path":"2 planetas.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd.mp3",
+  "volume":1.0,
+}

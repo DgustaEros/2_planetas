@@ -1,0 +1,47 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tl_chao",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[
+        76,224,223,0,186,0,0,0,187,0,0,0,0,0,0,0,75,0,0,0,39,0,0,0,77,0,0,0,113,0,0,0,79,82,38,0,40,159,114,
+        0,112,0,42,81,116,83,190,
+      ],},
+    {"$GMAutoTileSet":"","%Name":"autotile_3","closed_edge":false,"name":"autotile_3","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[
+        335,483,482,0,445,0,0,0,446,0,0,0,0,0,0,0,334,0,0,0,298,0,0,0,336,0,0,0,372,0,0,0,338,341,297,0,299,
+        0,373,0,371,0,301,340,375,342,449,
+      ],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"tl_chao",
+  "out_columns":37,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"2 planetas",
+    "path":"2 planetas.yyp",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_xao",
+    "path":"sprites/spr_xao/spr_xao.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1369,
+}
